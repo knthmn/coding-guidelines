@@ -11,17 +11,11 @@ Steps for an agent that sets up a project to use these guidelines. Ask the user 
 
    Use the newest tagged version unless the user names one.
 
-3. **Template identity.** If the project was created from web-app-template, add:
-
-   ```
-   This project is set up with web-app-template.
-   ```
-
-4. **Overrides.** Add exemptions or opt-outs only when the user asks for them:
+3. **Overrides.** Add exemptions or opt-outs only when the user asks for them:
 
    ```
    Guideline exemption: <rule-id>, scope <path or area>, reason <reason>
    Guideline opt-out: pack <pack-id>, reason <reason>
    ```
 
-5. **Review integration (optional).** If the user runs an agent code review, add a step that selects packs from the change and checks each rule in the selected packs. See `.dev/plan/design.md` in this repository, section "Review integration".
+4. **Review integration (optional).** If the user runs an agent code review, add a step that selects packs from the change and checks each rule in the selected packs. See `.dev/plan/design.md` in this repository, section "Review integration".

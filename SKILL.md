@@ -1,6 +1,6 @@
 ---
 name: coding-guidelines
-description: Coding guidelines for writing and reviewing code. Use when writing, changing or reviewing code in a project, to find the rules that apply (React, web frontend, UX, UI styling, API endpoints, code organization, web-app-template conventions).
+description: Coding guidelines for writing and reviewing code. Use when writing, changing or reviewing code in a project, to find the rules that apply (React, web frontend, UX, UI styling, API endpoints, code organization). For projects created from web-app-template, also read its conventions at https://github.com/knthmn/web-app-template/tree/dev/docs/conventions.
 ---
 
 # Coding guidelines
