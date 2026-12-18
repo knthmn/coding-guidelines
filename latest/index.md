@@ -18,9 +18,6 @@ Read a pack index only when the pack applies. The index of pack `<pack-id>` is `
 - `ux`: User Experience. Applies when: Any project with a user interface.
   Signals: Pages, screens, forms or components that users interact with.
   Rules: 31
-- `web-app-template`: Web App Convention. Applies when: Only when the project is set up with web-app-template.
-  Signals: AGENTS.md states the project is set up with web-app-template; TanStack Start, oRPC, Drizzle and Lingui in package.json.
-  Rules: 5
 - `web-frontend`: Web Frontend. Applies when: Any project with a browser frontend, whatever the UI framework.
   Signals: HTML pages, client-side JavaScript or a bundler such as Vite, webpack or Next.js.
   Rules: 12
